@@ -9,7 +9,7 @@ This project aims to develop a **system status display** using a Raspberry Pi an
 The primary goal is to enable a user-space application to **write** display text to the LCD. For LCD control commands (e.g., clear screen, set cursor position, backlight control), the application will utilize **`ioctl()`** calls, providing a clear separation of concerns. To ensure robust communication, the user-space application can **read** from the driver to obtain feedback on the LCD's status. This feedback might include confirmation of the last display operation's success or failure, or a simple "busy" or "idle" state of the LCD, as maintained and simulated by the driver. The motivation behind this project is to create a robust, direct-control display solution for embedded systems, emphasizing driver development skills and a fundamental understanding of hardware protocols.
 
 ### Hardware Block Diagram
-![diagram](./diagram.png)
+![image](https://github.com/user-attachments/assets/e1eaea2d-1274-473e-9535-1a9cc94714d1)
 
 ---
 ## Target Build System
